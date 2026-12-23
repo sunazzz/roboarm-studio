@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Clean Blockly toolbox & scrollbar styling */
+.blocklyToolboxDiv {
+  border-right: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.blocklyTreeLabel {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+.blocklySvg {
+  outline: none !important;
+}
+
+/* Prevent unused flyout scrollbar from showing as a blue bar in the middle of the canvas */
+.blocklyFlyoutScrollbar {
+  display: none !important;
+}
